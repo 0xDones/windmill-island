@@ -1,5 +1,7 @@
 # Windmill Island
 
+![The windmill island floating among clouds](docs/screenshot.png)
+
 An animated version of a painting of a windmill on a floating island. The sails
 and the small fantail turn, the island floats up and down, and clouds drift past
 behind it and, now and then, in front of it. Every cloud is picked at random, so
