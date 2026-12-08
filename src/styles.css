@@ -1,0 +1,120 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: #3d9cea;
+}
+
+.scene {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+
+.clouds {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.cloud {
+  position: absolute;
+  left: 0;
+  will-change: transform;
+  animation-name: drift;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+
+@keyframes drift {
+  from {
+    transform: translateX(var(--start-x)) scaleX(var(--flip));
+  }
+  to {
+    transform: translateX(var(--end-x)) scaleX(var(--flip));
+  }
+}
+
+.low-haze {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 10%;
+  background: linear-gradient(to bottom, rgb(236 243 252 / 0), rgb(236 243 252 / 0.95) 75%);
+  pointer-events: none;
+}
+
+.stage {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(var(--s));
+}
+
+.float {
+  position: absolute;
+  inset: 0;
+  animation: float 8s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-16px);
+  }
+}
+
+.sway {
+  position: absolute;
+  inset: 0;
+  transform-origin: 470px 880px;
+  animation: sway 13s ease-in-out infinite;
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-0.6deg);
+  }
+  50% {
+    transform: rotate(0.6deg);
+  }
+}
+
+.island {
+  position: absolute;
+}
+
+.rotor-plane {
+  position: absolute;
+  width: 0;
+  height: 0;
+  transform-origin: 0 0;
+}
+
+.rotor {
+  position: absolute;
+  overflow: visible;
+  animation-name: spin;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.sails {
+  animation-direction: reverse;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

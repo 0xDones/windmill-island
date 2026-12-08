@@ -1,0 +1,200 @@
+[
+  {
+    "file": "bank-2-1.png",
+    "kind": "bank",
+    "width": 1485,
+    "height": 283
+  },
+  {
+    "file": "bank-2-2.png",
+    "kind": "bank",
+    "width": 1494,
+    "height": 113
+  },
+  {
+    "file": "bank-2-3.png",
+    "kind": "bank",
+    "width": 1496,
+    "height": 197
+  },
+  {
+    "file": "bank-1.png",
+    "kind": "bank",
+    "width": 1410,
+    "height": 244
+  },
+  {
+    "file": "bank-2.png",
+    "kind": "bank",
+    "width": 1417,
+    "height": 211
+  },
+  {
+    "file": "bank-3.png",
+    "kind": "bank",
+    "width": 1415,
+    "height": 229
+  },
+  {
+    "file": "big-1.png",
+    "kind": "big",
+    "width": 450,
+    "height": 428
+  },
+  {
+    "file": "big-2.png",
+    "kind": "big",
+    "width": 496,
+    "height": 190
+  },
+  {
+    "file": "big-3.png",
+    "kind": "big",
+    "width": 472,
+    "height": 316
+  },
+  {
+    "file": "big-4.png",
+    "kind": "big",
+    "width": 481,
+    "height": 288
+  },
+  {
+    "file": "big-5.png",
+    "kind": "big",
+    "width": 485,
+    "height": 299
+  },
+  {
+    "file": "big-6.png",
+    "kind": "big",
+    "width": 490,
+    "height": 308
+  },
+  {
+    "file": "cumulus-1.png",
+    "kind": "cumulus",
+    "width": 452,
+    "height": 191
+  },
+  {
+    "file": "cumulus-2.png",
+    "kind": "cumulus",
+    "width": 255,
+    "height": 113
+  },
+  {
+    "file": "cumulus-3.png",
+    "kind": "cumulus",
+    "width": 536,
+    "height": 343
+  },
+  {
+    "file": "cumulus-4.png",
+    "kind": "cumulus",
+    "width": 540,
+    "height": 173
+  },
+  {
+    "file": "cumulus-5.png",
+    "kind": "cumulus",
+    "width": 417,
+    "height": 183
+  },
+  {
+    "file": "cumulus-6.png",
+    "kind": "cumulus",
+    "width": 432,
+    "height": 198
+  },
+  {
+    "file": "cumulus-7.png",
+    "kind": "cumulus",
+    "width": 181,
+    "height": 93
+  },
+  {
+    "file": "cumulus-8.png",
+    "kind": "cumulus",
+    "width": 509,
+    "height": 174
+  },
+  {
+    "file": "cumulus-9.png",
+    "kind": "cumulus",
+    "width": 420,
+    "height": 122
+  },
+  {
+    "file": "wisp-1.png",
+    "kind": "wisp",
+    "width": 259,
+    "height": 84
+  },
+  {
+    "file": "wisp-2.png",
+    "kind": "wisp",
+    "width": 258,
+    "height": 99
+  },
+  {
+    "file": "wisp-3.png",
+    "kind": "wisp",
+    "width": 262,
+    "height": 96
+  },
+  {
+    "file": "wisp-4.png",
+    "kind": "wisp",
+    "width": 282,
+    "height": 69
+  },
+  {
+    "file": "wisp-5.png",
+    "kind": "wisp",
+    "width": 271,
+    "height": 37
+  },
+  {
+    "file": "wisp-6.png",
+    "kind": "wisp",
+    "width": 261,
+    "height": 86
+  },
+  {
+    "file": "wisp-7.png",
+    "kind": "wisp",
+    "width": 282,
+    "height": 73
+  },
+  {
+    "file": "wisp-8.png",
+    "kind": "wisp",
+    "width": 268,
+    "height": 81
+  },
+  {
+    "file": "wisp-9.png",
+    "kind": "wisp",
+    "width": 277,
+    "height": 92
+  },
+  {
+    "file": "wisp-10.png",
+    "kind": "wisp",
+    "width": 269,
+    "height": 70
+  },
+  {
+    "file": "wisp-11.png",
+    "kind": "wisp",
+    "width": 242,
+    "height": 79
+  },
+  {
+    "file": "wisp-12.png",
+    "kind": "wisp",
+    "width": 270,
+    "height": 77
+  }
+]

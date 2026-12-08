@@ -1,0 +1,24 @@
+{
+  "name": "windmill-island",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "extract": "uv run --with numpy --with pillow --with opencv-python-headless python scripts/extract_layers.py",
+    "extract:clouds": "uv run --with numpy --with pillow --with opencv-python-headless python scripts/extract_clouds.py"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

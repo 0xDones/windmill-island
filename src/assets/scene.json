@@ -1,0 +1,48 @@
+{
+  "width": 941,
+  "height": 1672,
+  "island": {
+    "x": 84,
+    "y": 529,
+    "width": 778,
+    "height": 649
+  },
+  "skyStops": [
+    {
+      "offset": 0.0,
+      "color": "#126fc5"
+    },
+    {
+      "offset": 0.124,
+      "color": "#217dd2"
+    },
+    {
+      "offset": 0.25,
+      "color": "#308cdf"
+    },
+    {
+      "offset": 0.375,
+      "color": "#3d9cea"
+    },
+    {
+      "offset": 0.5,
+      "color": "#49a9f1"
+    },
+    {
+      "offset": 0.625,
+      "color": "#53b2f5"
+    },
+    {
+      "offset": 0.75,
+      "color": "#5cb5f4"
+    },
+    {
+      "offset": 0.875,
+      "color": "#63b0ec"
+    },
+    {
+      "offset": 1.0,
+      "color": "#679fdc"
+    }
+  ]
+}
